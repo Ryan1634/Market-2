@@ -1,0 +1,211 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multi-Vendor Marketplace</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><style>
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f4f4f4;
+    }
+
+    header {
+        background: #1a73e8;
+        color: white;
+        padding: 15px;
+        text-align: center;
+    }
+
+    nav {
+        background: #333;
+        padding: 10px;
+        text-align: center;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .ads {
+        background: #fff3cd;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-left: 5px solid #ffc107;
+    }
+
+    .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+    }
+
+    .product {
+        background: white;
+        padding: 15px;
+        border-radius: 5px;
+        box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    .product img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    .product button {
+        background: #1a73e8;
+        color: white;
+        border: none;
+        padding: 8px 15px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+    .product button:hover {
+        background: #0c5bd8;
+    }
+
+    .form-section {
+        background: white;
+        padding: 20px;
+        margin-top: 30px;
+        border-radius: 5px;
+    }
+
+    input, textarea, select {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+    }
+
+    footer {
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 40px;
+    }
+</style>
+
+</head><body><header>
+    <h1>Online Marketplace</h1>
+    <p>Advertise • Buy • Sell</p>
+</header><nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#sell">Sell</a>
+    <a href="#login">Login</a>
+    <a href="#register">Register</a>
+</nav><div class="container" id="home"><!-- Advertising Section -->
+<div class="ads">
+    <h2>🔥 Sponsored Ads</h2>
+    <p>Advertise your products here and reach more buyers!</p>
+</div>
+
+<!-- Product Listings -->
+
+<section id="products">
+    <h2>Available Products</h2>
+    <div class="products"><div class="product">
+        <img src="https://via.placeholder.com/200" alt="Product">
+        <h3>Smartphone</h3>
+        <p>Price: KES 25,000</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Product">
+        <h3>Laptop</h3>
+        <p>Price: KES 65,000</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Product">
+        <h3>Headphones</h3>
+        <p>Price: KES 3,500</p>
+        <button>Buy Now</button>
+    </div>
+
+</div>
+
+</section>
+
+<!-- Sell Product Section -->
+<section id="sell">
+<div class="form-section">
+    <h2>Sell a Product</h2>
+    <form>
+        <label>Product Name</label>
+        <input type="text" placeholder="Enter product name">
+
+        <label>Description</label>
+        <textarea placeholder="Describe your product"></textarea>
+
+        <label>Price</label>
+        <input type="number" placeholder="Enter price">
+
+        <label>Category</label>
+        <select>
+            <option>Electronics</option>
+            <option>Fashion</option>
+            <option>Home Appliances</option>
+            <option>Others</option>
+        </select>
+
+        <label>Upload Image</label>
+        <input type="file">
+
+        <button type="submit">Post Product</button>
+    </form>
+</div>
+
+</section>
+
+<!-- Login Section -->
+<section id="login" class="form-section">
+    <h2>Login</h2>
+    <form>
+        <label>Email</label>
+        <input type="email" placeholder="Enter email">
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter password">
+
+        <button type="submit">Login</button>
+    </form>
+</section>
+
+<!-- Register Section -->
+<section id="register" class="form-section">
+    <h2>Register</h2>
+    <form>
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter full name">
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter email">
+
+        <label>Password</label>
+        <input type="password" placeholder="Create password">
+
+        <button type="submit">Register</button>
+    </form>
+</section>
+
+</div><footer>
+    <p>&copy; 2026 Online Marketplace | All Rights Reserved</p>
+</footer></body>
+</html>
